@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:20:15Z",
+  "generated_at": "2026-12-06T03:58:26Z",
   "check_interval_minutes": 60,
   "candidate_count": 111,
   "healthy_count": 1,
@@ -18,7 +18,7 @@
   "instances": [
     {
       "url": "https://yt.chocolatemoo53.com",
-      "latency_ms": 2959,
+      "latency_ms": 17424,
       "test_video_id": "aqz-KE-bpKQ",
       "stream_count": 33,
       "verified_stream": {
@@ -27,7 +27,7 @@
         "content_type": "audio/mp4",
         "format": "audio/mp4; codecs=\"mp4a.40.5\""
       },
-      "version": "2026.12.05-957d725",
+      "version": "2026.12.05-b62b721",
       "playback_ratio": null
     }
   ],
