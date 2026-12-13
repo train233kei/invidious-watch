@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:07:54Z",
+  "generated_at": "2026-12-13T13:28:16Z",
   "check_interval_minutes": 60,
   "candidate_count": 111,
   "healthy_count": 3,
@@ -11,16 +11,30 @@
   "endpoints": {
     "video": {
       "working_instances": [
+        "https://yt.chocolatemoo53.com",
         "https://invidious.ducks.party",
-        "https://invidious.darkness.services",
-        "https://yt.chocolatemoo53.com"
+        "https://invidious.darkness.services"
       ]
     }
   },
   "instances": [
     {
+      "url": "https://yt.chocolatemoo53.com",
+      "latency_ms": 1561,
+      "test_video_id": "aqz-KE-bpKQ",
+      "stream_count": 33,
+      "verified_stream": {
+        "http_status": 206,
+        "bytes_received": 1024,
+        "content_type": "audio/mp4",
+        "format": "audio/mp4; codecs=\"mp4a.40.5\""
+      },
+      "version": "2026.12.13-0875fd0",
+      "playback_ratio": 1.0
+    },
+    {
       "url": "https://invidious.ducks.party",
-      "latency_ms": 1724,
+      "latency_ms": 3148,
       "test_video_id": "dQw4w9WgXcQ",
       "stream_count": 27,
       "verified_stream": {
@@ -34,9 +48,9 @@
     },
     {
       "url": "https://invidious.darkness.services",
-      "latency_ms": 2149,
-      "test_video_id": "dQw4w9WgXcQ",
-      "stream_count": 27,
+      "latency_ms": 8197,
+      "test_video_id": "aqz-KE-bpKQ",
+      "stream_count": 37,
       "verified_stream": {
         "http_status": 206,
         "bytes_received": 1024,
@@ -44,20 +58,6 @@
         "format": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\""
       },
       "version": "2026.06.06-771a3cb0",
-      "playback_ratio": 0.0
-    },
-    {
-      "url": "https://yt.chocolatemoo53.com",
-      "latency_ms": 6738,
-      "test_video_id": "dQw4w9WgXcQ",
-      "stream_count": 28,
-      "verified_stream": {
-        "http_status": 206,
-        "bytes_received": 1024,
-        "content_type": "audio/mp4",
-        "format": "audio/mp4; codecs=\"mp4a.40.5\""
-      },
-      "version": "2026.12.12-e2360fc",
       "playback_ratio": null
     }
   ],
