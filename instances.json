@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:41:01Z",
+  "generated_at": "2026-12-22T03:57:47Z",
   "check_interval_minutes": 60,
   "candidate_count": 111,
   "healthy_count": 2,
@@ -11,29 +11,15 @@
   "endpoints": {
     "video": {
       "working_instances": [
-        "https://invidious.darkness.services",
-        "https://yt.chocolatemoo53.com"
+        "https://yt.chocolatemoo53.com",
+        "https://invidious.darkness.services"
       ]
     }
   },
   "instances": [
     {
-      "url": "https://invidious.darkness.services",
-      "latency_ms": 2133,
-      "test_video_id": "aqz-KE-bpKQ",
-      "stream_count": 37,
-      "verified_stream": {
-        "http_status": 206,
-        "bytes_received": 1024,
-        "content_type": "video/mp4",
-        "format": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\""
-      },
-      "version": "2026.06.06-771a3cb0",
-      "playback_ratio": null
-    },
-    {
       "url": "https://yt.chocolatemoo53.com",
-      "latency_ms": 2160,
+      "latency_ms": 2243,
       "test_video_id": "aqz-KE-bpKQ",
       "stream_count": 33,
       "verified_stream": {
@@ -42,7 +28,21 @@
         "content_type": "audio/mp4",
         "format": "audio/mp4; codecs=\"mp4a.40.5\""
       },
-      "version": "2026.12.21-f1f3361",
+      "version": "2026.12.21-3b0ef68",
+      "playback_ratio": null
+    },
+    {
+      "url": "https://invidious.darkness.services",
+      "latency_ms": 14387,
+      "test_video_id": "dQw4w9WgXcQ",
+      "stream_count": 27,
+      "verified_stream": {
+        "http_status": 206,
+        "bytes_received": 1024,
+        "content_type": "video/mp4",
+        "format": "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\""
+      },
+      "version": "2026.06.06-771a3cb0",
       "playback_ratio": null
     }
   ],
