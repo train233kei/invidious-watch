@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:45:11Z",
+  "generated_at": "2027-01-01T00:33:06Z",
   "check_interval_minutes": 60,
   "candidate_count": 111,
   "healthy_count": 2,
@@ -19,7 +19,7 @@
   "instances": [
     {
       "url": "https://invidious.ducks.party",
-      "latency_ms": 2213,
+      "latency_ms": 2745,
       "test_video_id": "dQw4w9WgXcQ",
       "stream_count": 28,
       "verified_stream": {
@@ -33,7 +33,7 @@
     },
     {
       "url": "https://yt.chocolatemoo53.com",
-      "latency_ms": 5614,
+      "latency_ms": 4505,
       "test_video_id": "aqz-KE-bpKQ",
       "stream_count": 33,
       "verified_stream": {
