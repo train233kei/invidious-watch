@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:44:58Z",
+  "generated_at": "2027-01-01T22:46:41Z",
   "check_interval_minutes": 60,
   "candidate_count": 111,
   "healthy_count": 1,
@@ -18,7 +18,7 @@
   "instances": [
     {
       "url": "https://invidious.ducks.party",
-      "latency_ms": 2811,
+      "latency_ms": 2827,
       "test_video_id": "dQw4w9WgXcQ",
       "stream_count": 27,
       "verified_stream": {
